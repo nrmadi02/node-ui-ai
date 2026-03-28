@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+litellm
+python-dotenv
+pydantic
+pillow
+httpx
+replicate
+fal-client
